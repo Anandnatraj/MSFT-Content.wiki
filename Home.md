@@ -76,11 +76,16 @@ Cybersecurity ISV re-architects with microservices to catch more bad guys: [Link
 
 Energy company electrifies pace of innovation and expansion: [Link](https://customers.microsoft.com/en-US/story/ambit-energy)
 
+## New Marketing pages for customer acquisition
 
+Azure Container Service page: [Link](https://azure.microsoft.com/en-us/services/container-service/)
 
+Azure Container Instances landing page: [Link](	 https://azure.microsoft.com/services/container-instances/)
 
+Kubernetes landing page: Link[Link](https://azure.microsoft.com/services/container-service/kubernetes/)
 
+Containers in Microsoft: [Link](https://www.microsoft.com/en-us/cloud-platform/containers)
 
+Containers overview page: [Link](https://azure.microsoft.com/overview/containers/)
 
-
-
+Azure Container Registry: [Link](https://azure.microsoft.com/services/container-registry/)
