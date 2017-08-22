@@ -24,6 +24,8 @@ Presenter: Anand Chandramohan
 Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities (Microsoft S4/TechReady 2017)
+This presentation talks about why Azure PaaS is a world class platform for building and deploying Microservices, Serverless functions and Containers. It helps cloud sellers pitch high impact stories on Microservices and Containers to clients to help them in the digital transformation journey. There is also a demo of Azure Service Fabric, Azure Functions, and Azure Container Service and links to resources to get started with building cloud 
+native applications
 
 Link to presentation: [Link](https://www.dropbox.com/s/9kzmxk7etlvpiv4/CAD104BK_Chandramohan.pptx?dl=0)
 
@@ -35,6 +37,8 @@ Content created by: Anand Chandramohan
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
+This demo walks a user through various steps of taking an application from laptop to cloud using Docker containers, Docker Hub, Mesosphere DC/OS on Azure and Sysdig.
+
 Link to demo: [Link](https://www.dropbox.com/s/u1p857x97g5fyv1/Docker%20DC%3AOS%20Azure%20Demo.mp4?dl=0)
 
 Presenter: Anand Chandramohan
@@ -42,6 +46,7 @@ Presenter: Anand Chandramohan
 Content created by: Anand Chandramohan
 
 ### Docker + Microsoft – investing in the future of your applications (DockerCon 2017):  
+This presentation delves into Microsoft's container strategy and positions various offerings.
 
 Link to presentation: [Link](https://www.dropbox.com/s/ojtoklcnmikj5zz/Ecosystem%20Track%20Presentation.pptx?dl=0)
 
@@ -49,10 +54,13 @@ Content created by: Anand Chandramohan
 
 ### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation:  
 Link to e-book: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
+This e-book describes the inner and outer loop of application development using containers and describes how to develop containerized apps using Microsoft and open source technologies
 
 Content inputs and review by: Anand Chandramohan
 
-## Launch Blogs
+## Product Launch Blogs
+
+A collection of various product launch blogs from Sep 2016 - Aug 2017
 
 Azure Container Instances Launch: [Link](https://azure.microsoft.com/en-us/blog/announcing-azure-container-instances/)
 
