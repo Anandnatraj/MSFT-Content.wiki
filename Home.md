@@ -9,7 +9,16 @@ Deliver scalable, reliable applications faster to meet the ever-changing demands
 
 Link to recording: https://azure.microsoft.com/en-us/solutions/microservice-applications/
 
-Presenter: Anand Chandramohan Content created by: Anand Chandramohan
+Presenter: Anand Chandramohan 
+Content created by: Anand Chandramohan
+
+## Understand the future of software development in the cloud with the Azure Application Platform
+The Microsoft Azure Application Platform comprises of a rich set of PaaS Services that allows you to be more productive when you're developing applications in the cloud. In this session we look at the current state of the Azure Application Platform and look ahead to where the platform is heading.
+
+Link to recording: https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of
+
+Presenter: Anand Chandramohan 
+Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities
 
@@ -21,10 +30,10 @@ Presenter: Anand Chandramohan Content created by: Anand Chandramohan
 
 ### Docker + Microsoft – investing in the future of your applications:  
 
-Link to recording Presenter 
+Link to e-book: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf) 
 Content created by: Anand Chandramohan
 
-### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation: https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf 
+### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation:  
 Content inputs and review by: Anand Chandramohan
 
 ## Launch Blogs
