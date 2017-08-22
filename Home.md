@@ -10,6 +10,7 @@ Deliver scalable, reliable applications faster to meet the ever-changing demands
 Link to recording: https://azure.microsoft.com/en-us/solutions/microservice-applications/
 
 Presenter: Anand Chandramohan
+
 Content created by: Anand Chandramohan
 
 ## Understand the future of software development in the cloud with the Azure Application Platform
