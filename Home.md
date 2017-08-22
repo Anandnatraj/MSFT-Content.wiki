@@ -10,9 +10,9 @@ Deliver scalable, reliable applications faster to meet the ever-changing demands
 Link to recording: [Link](https://azure.microsoft.com/en-us/solutions/microservice-applications/)
 (register for webinar to obtain the session recording)
 
-    Presenter: Anand Chandramohan
+>Presenter: Anand Chandramohan
 
-    Content created by: Anand Chandramohan
+>Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities (Microsoft S4/TechReady 2017)
 This presentation talks about why Azure PaaS is a world class platform for building and deploying Microservices, Serverless functions and Containers. It helps cloud sellers pitch high impact stories on Microservices and Containers to clients to help them in the digital transformation journey. There is also a demo of Azure Service Fabric, Azure Functions, and Azure Container Service and links to resources to get started with building cloud 
