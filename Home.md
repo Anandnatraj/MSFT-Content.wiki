@@ -68,6 +68,14 @@ Continuous integration and deployment to Azure Container Service: [Link](https:/
 
 Azure Service Fabric for Windows Server now GA: [Link](https://azure.microsoft.com/en-us/blog/azure-service-fabric-for-windows-server-now-ga/)
 
+## Customer Case studies / References
+
+Esri builds flexible mapping managed service in the cloud: [Link](https://customers.microsoft.com/en-US/story/esri)
+
+Cybersecurity ISV re-architects with microservices to catch more bad guys: [Link](https://customers.microsoft.com/en-US/story/biocatch)
+
+Energy company electrifies pace of innovation and expansion: [Link](https://customers.microsoft.com/en-US/story/ambit-energy)
+
 
 
 
