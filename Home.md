@@ -53,8 +53,8 @@ Link to presentation: [Link](https://www.dropbox.com/s/ojtoklcnmikj5zz/Ecosystem
 Content created by: Anand Chandramohan
 
 ### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation:  
-Link to e-book: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
-This e-book describes the inner and outer loop of application development using containers and describes how to develop containerized apps using Microsoft and open source technologies
+
+This e-book describes the inner and outer loop of application development using containers and describes how to develop containerized apps using Microsoft and open source technologies: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
 
 Content inputs and review by: Anand Chandramohan
 
