@@ -94,7 +94,7 @@ Azure Container Service page: [Link](https://azure.microsoft.com/en-us/services/
 
 Azure Container Instances landing page: [Link](	 https://azure.microsoft.com/services/container-instances/)
 
-Kubernetes landing page: Link[Link](https://azure.microsoft.com/services/container-service/kubernetes/)
+Kubernetes landing page:[Link](https://azure.microsoft.com/services/container-service/kubernetes/)
 
 Containers in Microsoft: [Link](https://www.microsoft.com/en-us/cloud-platform/containers)
 
