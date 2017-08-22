@@ -28,7 +28,9 @@ Link to presentation:
 
 Link to recording:
 
-Presenter: Anand Chandramohan Content created by: Anand Chandramohan
+Presenter: Anand Chandramohan 
+
+Content created by: Anand Chandramohan
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
