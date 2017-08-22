@@ -7,7 +7,7 @@ Product GTM content on Containers/Microservices developed by Anand Chandramohan 
 ### Microservice applications: 
 Deliver scalable, reliable applications faster to meet the ever-changing demands of your customers as your business grows. Born-in-the-cloud services built on a rich Microservices platform, free developers from infrastructure concerns and help them realize the full potential of the Cloud.
 
-Link to recording: https://azure.microsoft.com/en-us/solutions/microservice-applications/
+Link to recording: [Link](https://azure.microsoft.com/en-us/solutions/microservice-applications/)
 (register for webinar to obtain the session recording
 
 Presenter: Anand Chandramohan
@@ -17,7 +17,7 @@ Content created by: Anand Chandramohan
 ### Understand the future of software development in the cloud with the Azure Application Platform
 The Microsoft Azure Application Platform comprises of a rich set of PaaS Services that allows you to be more productive when you're developing applications in the cloud. In this session we look at the current state of the Azure Application Platform and look ahead to where the platform is heading.
 
-Link to recording: https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of
+Link to recording: [Link](https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of)
 
 Presenter: Anand Chandramohan
 
