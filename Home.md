@@ -35,7 +35,7 @@ Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
-### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
+### Demo of running Mesosphere DC/OS on Azure Link to recording (Microsoft Ignite 2016 ACS booth): 
 
 This demo walks a user through various steps of taking an application from laptop to cloud using Docker containers, Docker Hub, Mesosphere DC/OS on Azure and Sysdig.
 
