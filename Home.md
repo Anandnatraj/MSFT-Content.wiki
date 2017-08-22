@@ -4,7 +4,7 @@ Product GTM content on Containers/Microservices developed by Anand Chandramohan 
 
 ## Presentations
 
-### Microservice applications: 
+### Microservice applications (Azure Webinar series): 
 Deliver scalable, reliable applications faster to meet the ever-changing demands of your customers as your business grows. Born-in-the-cloud services built on a rich Microservices platform, free developers from infrastructure concerns and help them realize the full potential of the Cloud.
 
 Link to recording: [Link](https://azure.microsoft.com/en-us/solutions/microservice-applications/)
@@ -14,7 +14,7 @@ Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
-### Understand the future of software development in the cloud with the Azure Application Platform
+### Understand the future of software development in the cloud with the Azure Application Platform (Microsoft Ignite 2016)
 The Microsoft Azure Application Platform comprises of a rich set of PaaS Services that allows you to be more productive when you're developing applications in the cloud. In this session we look at the current state of the Azure Application Platform and look ahead to where the platform is heading.
 
 Link to recording: [Link](https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of)
@@ -23,7 +23,7 @@ Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
-### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities
+### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities (Microsoft S4/TechReady 2017)
 
 Link to presentation: [Link](https://www.dropbox.com/s/9kzmxk7etlvpiv4/CAD104BK_Chandramohan.pptx?dl=0)
 
@@ -41,7 +41,7 @@ Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
-### Docker + Microsoft – investing in the future of your applications:  
+### Docker + Microsoft – investing in the future of your applications (DockerCon 2017):  
 
 Link to presentation: [Link](https://www.dropbox.com/s/ojtoklcnmikj5zz/Ecosystem%20Track%20Presentation.pptx?dl=0)
 
