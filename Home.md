@@ -9,6 +9,7 @@ Deliver scalable, reliable applications faster to meet the ever-changing demands
 
 Link to recording: https://azure.microsoft.com/en-us/solutions/microservice-applications/
 (register for webinar to obtain the session recording
+
 Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
