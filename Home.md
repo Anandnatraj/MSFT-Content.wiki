@@ -48,3 +48,26 @@ Link to e-book: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C
 Content inputs and review by: Anand Chandramohan
 
 ## Launch Blogs
+
+Azure Container Instances Launch: [Link](https://azure.microsoft.com/en-us/blog/announcing-azure-container-instances/)
+
+Microsoft Joins CNCF: [Link](https://azure.microsoft.com/en-us/blog/announcing-cncf/)
+
+Kubernetes on Azure Container Service GA: [Link](https://azure.microsoft.com/en-us/blog/kubernetes-now-generally-available-on-azure-container-service/)
+
+Azure Container Service: the cloud’s most open option for containers: [Link](https://azure.microsoft.com/en-us/blog/azure-container-service-the-cloud-s-most-open-option-for-containers/)
+
+Azure Container Registry Preview: [Link](https://azure.microsoft.com/en-us/blog/azure-container-registry-preview/)
+
+Continuous integration and deployment to Azure Container Service: [Link](https://azure.microsoft.com/en-us/blog/continuous-integration-and-deployment-to-azure-container-service/)
+
+Azure Service Fabric for Windows Server now GA: [Link](https://azure.microsoft.com/en-us/blog/azure-service-fabric-for-windows-server-now-ga/)
+
+
+
+
+
+
+
+
+
