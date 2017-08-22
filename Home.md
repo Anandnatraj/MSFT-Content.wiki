@@ -19,22 +19,27 @@ The Microsoft Azure Application Platform comprises of a rich set of PaaS Service
 Link to recording: https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of
 
 Presenter: Anand Chandramohan
+
 Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities
 
 Link to presentation:
+
 Link to recording:
+
 Presenter: Anand Chandramohan Content created by: Anand Chandramohan
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
 Presenter: Anand Chandramohan
+
 Content created by: Anand Chandramohan
 
 ### Docker + Microsoft – investing in the future of your applications:  
 
 Link to e-book: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
+
 Content created by: Anand Chandramohan
 
 ### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation:  
