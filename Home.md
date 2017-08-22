@@ -22,7 +22,9 @@ Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities
 
-Link to presentation: Link to recording: Presenter: Anand Chandramohan Content created by: Anand Chandramohan
+Link to presentation: 
+Link to recording: 
+Presenter: Anand Chandramohan Content created by: Anand Chandramohan
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
