@@ -8,7 +8,7 @@ Product GTM content on Azure Application Platform, containers & microservices de
 Deliver scalable, reliable applications faster to meet the ever-changing demands of your customers as your business grows. Born-in-the-cloud services built on a rich Microservices platform, free developers from infrastructure concerns and help them realize the full potential of the Cloud.
 
 Link to recording: [Link](https://azure.microsoft.com/en-us/solutions/microservice-applications/)
-(register for webinar to obtain the session recording
+(register for webinar to obtain the session recording)
 
 Presenter: Anand Chandramohan
 
