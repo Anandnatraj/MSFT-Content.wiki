@@ -54,7 +54,9 @@ This presentation delves into Microsoft's container strategy and positions vario
 
 ### Containerized Docker Application Lifecycle with Microsoft Platform and Tools Link to presentation:  
 
-This e-book describes the inner and outer loop of application development using containers and describes how to develop containerized apps using Microsoft and open source technologies: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
+This e-book describes the inner and outer loop of application development using containers and describes how to develop containerized apps using Microsoft and open source technologies
+
+>Link to Presentation: [Link](https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf)
 
 >Content inputs and review by: Anand Chandramohan
 
@@ -82,22 +84,22 @@ A collection of various product launch blogs from Sep 2016 - Aug 2017
 
 ## Customer Case studies / References
 
-Esri builds flexible mapping managed service in the cloud: [Link](https://customers.microsoft.com/en-US/story/esri)
+- Esri builds flexible mapping managed service in the cloud: [Link](https://customers.microsoft.com/en-US/story/esri)
 
-Cybersecurity ISV re-architects with microservices to catch more bad guys: [Link](https://customers.microsoft.com/en-US/story/biocatch)
+- Cybersecurity ISV re-architects with microservices to catch more bad guys: [Link](https://customers.microsoft.com/en-US/story/biocatch)
 
-Energy company electrifies pace of innovation and expansion: [Link](https://customers.microsoft.com/en-US/story/ambit-energy)
+- Energy company electrifies pace of innovation and expansion: [Link](https://customers.microsoft.com/en-US/story/ambit-energy)
 
 ## New Marketing pages for driving customer acquisition and trials
 
-Azure Container Service page: [Link](https://azure.microsoft.com/en-us/services/container-service/)
+- Azure Container Service page: [Link](https://azure.microsoft.com/en-us/services/container-service/)
 
-Azure Container Instances landing page: [Link](	 https://azure.microsoft.com/services/container-instances/)
+- Azure Container Instances landing page: [Link](	 https://azure.microsoft.com/services/container-instances/)
 
-Kubernetes landing page:[Link](https://azure.microsoft.com/services/container-service/kubernetes/)
+- Kubernetes landing page:[Link](https://azure.microsoft.com/services/container-service/kubernetes/)
 
-Containers in Microsoft: [Link](https://www.microsoft.com/en-us/cloud-platform/containers)
+- Containers in Microsoft: [Link](https://www.microsoft.com/en-us/cloud-platform/containers)
 
-Containers overview page: [Link](https://azure.microsoft.com/overview/containers/)
+- Containers overview page: [Link](https://azure.microsoft.com/overview/containers/)
 
-Azure Container Registry: [Link](https://azure.microsoft.com/services/container-registry/)
+- Azure Container Registry: [Link](https://azure.microsoft.com/services/container-registry/)
