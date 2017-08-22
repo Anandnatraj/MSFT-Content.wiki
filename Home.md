@@ -26,7 +26,8 @@ Link to presentation: Link to recording: Presenter: Anand Chandramohan Content c
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
-Presenter: Anand Chandramohan Content created by: Anand Chandramohan
+Presenter: Anand Chandramohan 
+Content created by: Anand Chandramohan
 
 ### Docker + Microsoft – investing in the future of your applications:  
 
