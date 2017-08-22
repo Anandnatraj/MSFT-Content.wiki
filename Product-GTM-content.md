@@ -1,1 +1,1 @@
-# Welcome to the MSFT-Content wiki!
+# Welcome to the Azure GTM content wiki!
