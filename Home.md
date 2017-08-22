@@ -58,6 +58,10 @@ Azure Container Instances Launch: [Link](https://azure.microsoft.com/en-us/blog/
 
 Microsoft Joins CNCF: [Link](https://azure.microsoft.com/en-us/blog/announcing-cncf/)
 
+Microsoft to acquire Deis to help companies innovate with containers: [Link](https://blogs.microsoft.com/blog/2017/04/10/microsoft-acquire-deis-help-companies-innovate-containers/)
+
+Streamlining Kubernetes development with Draft: [Link](https://azure.microsoft.com/en-us/blog/streamlining-kubernetes-development-with-draft/)
+
 Kubernetes on Azure Container Service GA: [Link](https://azure.microsoft.com/en-us/blog/kubernetes-now-generally-available-on-azure-container-service/)
 
 Azure Container Service: the cloud’s most open option for containers: [Link](https://azure.microsoft.com/en-us/blog/azure-container-service-the-cloud-s-most-open-option-for-containers/)
