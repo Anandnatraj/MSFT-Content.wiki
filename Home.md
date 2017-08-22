@@ -24,7 +24,7 @@ Content created by: Anand Chandramohan
 
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities
 
-Link to presentation:
+Link to presentation: [Link](https://www.dropbox.com/s/9kzmxk7etlvpiv4/CAD104BK_Chandramohan.pptx?dl=0)
 
 Link to recording:
 
@@ -34,11 +34,15 @@ Content created by: Anand Chandramohan
 
 ### Demo of runnning Mesosphere DC/OS on Azure Link to recording: 
 
+Link to demo: [Link](https://www.dropbox.com/s/u1p857x97g5fyv1/Docker%20DC%3AOS%20Azure%20Demo.mp4?dl=0)
+
 Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
 ### Docker + Microsoft – investing in the future of your applications:  
+
+Link to presentation: [Link](https://www.dropbox.com/s/ojtoklcnmikj5zz/Ecosystem%20Track%20Presentation.pptx?dl=0)
 
 Content created by: Anand Chandramohan
 
