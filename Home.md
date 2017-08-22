@@ -14,15 +14,6 @@ Presenter: Anand Chandramohan
 
 Content created by: Anand Chandramohan
 
-### Understand the future of software development in the cloud with the Azure Application Platform (Microsoft Ignite 2016)
-The Microsoft Azure Application Platform comprises of a rich set of PaaS Services that allows you to be more productive when you're developing applications in the cloud. In this session we look at the current state of the Azure Application Platform and look ahead to where the platform is heading.
-
-Link to recording: [Link](https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of)
-
-Presenter: Anand Chandramohan
-
-Content created by: Anand Chandramohan
-
 ### Demystifying Azure PaaS and development options to help drive effective app modernization opportunities (Microsoft S4/TechReady 2017)
 This presentation talks about why Azure PaaS is a world class platform for building and deploying Microservices, Serverless functions and Containers. It helps cloud sellers pitch high impact stories on Microservices and Containers to clients to help them in the digital transformation journey. There is also a demo of Azure Service Fabric, Azure Functions, and Azure Container Service and links to resources to get started with building cloud 
 native applications
@@ -40,6 +31,15 @@ Content created by: Anand Chandramohan
 This demo walks a user through various steps of taking an application from laptop to cloud using Docker containers, Docker Hub, Mesosphere DC/OS on Azure and Sysdig.
 
 Link to demo: [Link](https://www.dropbox.com/s/u1p857x97g5fyv1/Docker%20DC%3AOS%20Azure%20Demo.mp4?dl=0)
+
+Presenter: Anand Chandramohan
+
+Content created by: Anand Chandramohan
+
+### Understand the future of software development in the cloud with the Azure Application Platform (Microsoft Ignite 2016)
+The Microsoft Azure Application Platform comprises of a rich set of PaaS Services that allows you to be more productive when you're developing applications in the cloud. In this session we look at the current state of the Azure Application Platform and look ahead to where the platform is heading.
+
+Link to recording: [Link](https://channel9.msdn.com/events/Ignite/2016/BRK2085-TS?term=understand%20the%20future%20of)
 
 Presenter: Anand Chandramohan
 
