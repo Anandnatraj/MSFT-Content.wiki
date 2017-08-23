@@ -20,7 +20,7 @@ native applications
 
 >Link to presentation: [Link](https://www.dropbox.com/s/9kzmxk7etlvpiv4/CAD104BK_Chandramohan.pptx?dl=0)
 
->Link to recording: TBD
+>Link to recording: [Link](https://www.dropbox.com/s/z7q3trpthrbfq3b/CAD104BK.mp4?dl=0)
 
 >Presenter: Anand Chandramohan 
 
