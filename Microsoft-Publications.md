@@ -64,9 +64,9 @@ This e-book describes the inner and outer loop of application development using 
 
 A collection of various product launch blogs from Sep 2016 - Aug 2017
 
-- Community blog on OpenAI: [Link] (https://open.microsoft.com/2018/01/22/openai-masters-scale-kubernetes-azure/)
+- Community blog on OpenAI: [[Link](https://open.microsoft.com/2018/01/22/openai-masters-scale-kubernetes-azure/)] 
 
-- Community blog on KubeCon 2017: [Link] (https://open.microsoft.com/2017/12/13/top-themes-from-kubecon-2017/)
+- Community blog on KubeCon 2017: [[Link](https://open.microsoft.com/2017/12/13/top-themes-from-kubecon-2017/)]
 
 - Azure Container Instances Launch: [Link](https://azure.microsoft.com/en-us/blog/announcing-azure-container-instances/)
 
