@@ -1,4 +1,4 @@
-# Azure-GTM-Content
+# Azure-Published-Content
 
 Product GTM content on Azure Application Platform, containers & microservices developed by Anand Chandramohan for Azure Platform-as-a-Serivice Marketing
 
